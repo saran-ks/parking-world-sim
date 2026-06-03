@@ -39,7 +39,7 @@ def download_satellite_image(lat,lon,zoom,width,height,token):
     #Print out what's going on so we can see the progress
     print("Fetching satellite image.....")
     print(f"Location: latitude={lat}, longitude={lon}")
-    print(f"URL: {url}")
+    print(f"URL: [token hidden]")
 
     #requests.get() is how we ask the Internet for something, in this case the satellite image
     #response is an object here(containing multiple things, including the status code and the content of the response)
