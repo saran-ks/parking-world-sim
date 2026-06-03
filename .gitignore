@@ -1,0 +1,16 @@
+# Images and data files
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Large data
+*.bin
+*.pt
+*.pth
